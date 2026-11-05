@@ -282,8 +282,8 @@ KAKAOCLI_BIN="$HOME/.local/bin/kakaocli" .venv/bin/python menu.py
 | `TARGET` / `--target` | 내톡방 | 톡방 이름(부분일치) 또는 chat-id |
 | `DRY_RUN` / `--dry-run`,`--no-dry-run` | true | 초안만 vs 실제 전송 |
 | `USE_SELF` / `--use-self`,`--no-use-self` | false | 읽기는 TARGET, 전송은 '나와의 채팅' 또는 TARGET으로 |
-| `MODEL` / `--model` | anthropic/claude-sonnet-5 | 봇 응답 판단 모델 (OpenRouter 슬러그) |
-| `STYLE_MODEL` / `update_style.py --model` | anthropic/claude-opus-4.8 | 말투 갱신 모델 (OpenRouter 슬러그) |
+| `MODEL` / `--model` | ~anthropic/claude-sonnet-latest | 봇 응답 판단 모델 (OpenRouter 슬러그) |
+| `STYLE_MODEL` / `update_style.py --model` | ~anthropic/claude-opus-latest | 말투 갱신 모델 (OpenRouter 슬러그) |
 | `CONTEXT_LIMIT` / `--context-limit` | 40 | LLM에 넘기는 최근 맥락 메시지 수 |
 | `POLL_SECONDS` / `--poll-seconds` | 10 | 루프 폴링 주기(초) |
 | `DELAY_MIN` / `--delay-min` | 3 | 응답 전 랜덤 대기 하한(초) |

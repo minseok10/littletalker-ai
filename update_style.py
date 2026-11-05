@@ -27,7 +27,7 @@ import kakao_bot as kb  # parse_env_file/.env 로드, kakaocli, resolve_chat, fe
 
 
 # 이름·별명·프로필 분석은 항상 Opus 4.8로 수행한다.
-PROFILE_ANALYSIS_MODEL = "anthropic/claude-opus-4.8"
+PROFILE_ANALYSIS_MODEL = "~anthropic/claude-opus-latest"
 
 
 def infer_name(msgs):
