@@ -39,8 +39,8 @@ KAKAOCLI_BIN = os.environ.get("KAKAOCLI_BIN", "kakaocli")
 # 내장 기본값
 DEFAULTS = {
     "TARGET": "내톡방",
-    "MODEL": "anthropic/claude-sonnet-5.5",      # 봇 응답 판단 기본 모델(OpenRouter)
-    "STYLE_MODEL": "anthropic/claude-opus-5.5", # 말투 갱신 기본 모델(OpenRouter)
+    "MODEL": "~anthropic/claude-sonnet-latest", # 봇 응답 판단 기본 모델(OpenRouter)
+    "STYLE_MODEL": "~anthropic/claude-opus-latest", # 말투 갱신 기본 모델(OpenRouter)
     "DRY_RUN": True,        # 안전 기본값. 실제 전송하려면 false 로.
     "USE_SELF": False,      # true면 전송을 자기채팅으로 (읽기는 TARGET)
     "CONTEXT_LIMIT": 40,    # LLM에 넘기는 최근 맥락 메시지 수
